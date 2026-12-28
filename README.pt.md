@@ -105,6 +105,9 @@ Só no modo normal e à mão. O rápido já faz isto.
 
 1. Carrega em <kbd>F11</kbd>, muda o que precisas (**CONNECT**, **OTHER SET**...) e carrega outra vez em <kbd>F11</kbd>.
 
+> [!NOTE]
+> No EuroScope, o <kbd>F11</kbd> aproxima o mapa e o <kbd>F12</kbd> afasta. Com esta ferramenta o <kbd>F11</kbd> passa a ser o ecrã inteiro: para aproximar, usa a roda do rato.
+
 ## Comandos
 
 | Comando | O que faz |

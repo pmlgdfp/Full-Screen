@@ -105,6 +105,9 @@ Only for the normal way and by hand. The quick way already does this.
 
 1. Press <kbd>F11</kbd>, change what you need (**CONNECT**, **OTHER SET**...) and press <kbd>F11</kbd> again.
 
+> [!NOTE]
+> In EuroScope, <kbd>F11</kbd> zooms in and <kbd>F12</kbd> zooms out. With this tool <kbd>F11</kbd> becomes full screen: to zoom in, use the mouse wheel.
+
 ## Commands
 
 | Command | What it does |
