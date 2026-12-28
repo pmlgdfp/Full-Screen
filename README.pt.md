@@ -2,13 +2,15 @@
 
 O EuroScope em ecrã inteiro com a tecla F11.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Full-Screen-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Full-Screen/releases/latest) · [Manual em PDF](manual/Full-Screen-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Full-Screen/total?label=downloads)
 
 ![Full Screen](images/full-screen.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Full-Screen-Quick.exe`](download/Full-Screen-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Full-Screen-Quick.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. Clica no radar e carrega em <kbd>F11</kbd>.
 
@@ -33,14 +35,14 @@ O **Full Screen** tira a barra de título do Windows e a barra de menus do EuroS
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Full-Screen/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Full-Screen-Quick.exe`](download/Full-Screen-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Full-Screen-Setup.exe`](download/Full-Screen-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Full-Screen.zip`](download/Full-Screen.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Full-Screen.dll`](download/Full-Screen.dll?raw=true) | Só o plugin. |
+| [`Full-Screen-Quick.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Full-Screen-Setup.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Full-Screen.zip`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Full-Screen.dll`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen.dll) | Só o plugin. |
 
 ### Rápido
 

@@ -2,13 +2,15 @@
 
 EuroScope in full screen with the F11 key.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Full-Screen-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Full-Screen/releases/latest) · [Manual in PDF](manual/Full-Screen-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Full-Screen/total?label=downloads)
 
 ![Full Screen](images/full-screen.png)
 
 ## Install and use, in short
 
-1. Download [`Full-Screen-Quick.exe`](download/Full-Screen-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Full-Screen-Quick.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. Click the radar and press <kbd>F11</kbd>.
 
@@ -33,14 +35,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Full-Screen/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Full-Screen-Quick.exe`](download/Full-Screen-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Full-Screen-Setup.exe`](download/Full-Screen-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Full-Screen.zip`](download/Full-Screen.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Full-Screen.dll`](download/Full-Screen.dll?raw=true) | Only the plug-in. |
+| [`Full-Screen-Quick.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Full-Screen-Setup.exe`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Full-Screen.zip`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Full-Screen.dll`](https://github.com/pmlgdfp/Full-Screen/releases/latest/download/Full-Screen.dll) | Only the plug-in. |
 
 ### The quick way
 
